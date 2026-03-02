@@ -1,0 +1,5 @@
+{
+  "name": "Intelligent Battery Safety System",
+  "description": "An anomaly detection system for battery packs using machine learning techniques to identify early faults in voltage, current, and temperature.",
+  "requestFramePermissions": []
+}
